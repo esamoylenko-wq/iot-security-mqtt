@@ -1,0 +1,9 @@
+user admin
+topic readwrite #
+
+user sensor
+topic write home/sensors/#
+
+user actuator
+topic read home/actuators/#
+topic write home/actuators/+/state
